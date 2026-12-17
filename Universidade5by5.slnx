@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Universidade5by5.Data/Universidade5by5.Data.csproj" />
+  <Project Path="Universidade5by5.Model/Universidade5by5.Model.csproj" />
+  <Project Path="Universidade5by5.Repository/Universidade5by5.Repository.csproj" />
+  <Project Path="Universidade5by5.view/Universidade5by5.view.csproj" />
+</Solution>
